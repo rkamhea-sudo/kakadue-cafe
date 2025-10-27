@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kakadue Café & Spiseri</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #fcf8f3;
+      color: #3e2f1c;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #e0c8a6;
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header img {
+      width: 120px;
+      height: auto;
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+    }
+    nav {
+      background-color: #f3e7d2;
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      padding: 1rem 0;
+      box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      text-decoration: none;
+      color: #3e2f1c;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #8b6f47;
+    }
+    section {
+      padding: 3rem 1rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      border-bottom: 2px solid #d2b48c;
+      padding-bottom: 0.5rem;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+    h3 {
+      color: #7a5c3a;
+      margin-top: 2rem;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dotted #c9ad8b;
+      padding: 0.7rem 0;
+      font-size: 1.1rem;
+    }
+    footer {
+      text-align: center;
+      background-color: #e0c8a6;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+      box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 500px;
+      margin: auto;
+      background: #fff8f0;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    input, textarea {
+      padding: 0.8rem;
+      border: 1px solid #bfa48a;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    button {
+      background-color: #a87b50;
+      border: none;
+      padding: 0.9rem;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+      border-radius: 6px;
+      font-size: 1rem;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #8f653d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="Design uten navn (2).png" alt="Kakadue Café & Spiseri logo">
+    <h1>Kakadue Café & Spiseri</h1>
+    <p>Velkommen til vår koselige café i hjertet av byen!</p>
+  </header>
+
+  <nav>
+    <a href="#meny">Meny</a>
+    <a href="#kontakt">Kontakt oss</a>
+  </nav>
+
+  <section id="meny">
+    <h2>Meny</h2>
+
+    <h3>Salater</h3>
+    <div class="menu-item"><span>Kyllingsalat m/bacon</span><span>199,-</span></div>
+    <div class="menu-item"><span>Ost- og skinkesalat</span><span>189,-</span></div>
+    <div class="menu-item"><span>Rekesalat</span><span>209,-</span></div>
+
+    <h3>Varme retter</h3>
+    <div class="menu-item"><span>Kebabtallerken m/pommes frites og hvitløksaus</span><span>229,-</span></div>
+    <div class="menu-item"><span>Sprøbakt torsk m/pommes frites og remulade</span><span>219,-</span></div>
+    <div class="menu-item"><span>Rødspette m/pommes frites og remulade</span><span>219,-</span></div>
+    <div class="menu-item"><span>Scampitallerken m/pommes frites, salat og sursøt</span><span>229,-</span></div>
+    <div class="menu-item"><span>Nuggetstall. (8 stk) m/pommes frites, salat</span><span>219,-</span></div>
+
+    <h3>Barnemeny</h3>
+    <div class="menu-item"><span>Hamburger m/pommes frites</span><span>129,-</span></div>
+    <div class="menu-item"><span>Pølse m/pommes frites</span><span>105,-</span></div>
+    <div class="menu-item"><span>Nuggets (5 stk) m/pommes frites</span><span>129,-</span></div>
+    <div class="menu-item"><span>Pannekaker</span><span>109,-</span></div>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt oss</h2>
+    <form>
+      <input type="text" placeholder="Navn" required>
+      <input type="email" placeholder="E-post" required>
+      <textarea rows="5" placeholder="Melding" required></textarea>
+      <button type="submit">Send melding</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kakadue Café & Spiseri. Alle rettigheter reservert.</p>
+  </footer>
+</body>
+</html>
